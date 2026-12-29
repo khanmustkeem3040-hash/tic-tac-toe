@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic-Tac-Toe Game</title>
+  <link rel="stylesheet" href="stylec.css" />
+</head>
+<body>
+  <div class="msg-container hide">
+    <p id="msg">Winner</p>
+    <button id="new-btn">New Game</button>
+  </div>
+  <main>
+    <h1>Tic Tac Toe</h1>
+
+    <div class="mode-bar">
+      <button id="mode-pvp" class="mode-btn active">2 Players</button>
+      <button id="mode-ai" class="mode-btn">vs Computer (AI)</button>
+    </div>
+
+    <p id="turn-indicator">Turn: O</p>
+
+    <div class="scoreboard">
+      <div class="score-card">
+        <span id="label-o">Player O</span>
+        <strong id="score-o">0</strong>
+      </div>
+      <div class="score-card">
+        <span>Draws</span>
+        <strong id="score-draw">0</strong>
+      </div>
+      <div class="score-card">
+        <span id="label-x">Player X</span>
+        <strong id="score-x">0</strong>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="game">
+        <button class="box" aria-label="Box 1"></button>
+        <button class="box" aria-label="Box 2"></button>
+        <button class="box" aria-label="Box 3"></button>
+        <button class="box" aria-label="Box 4"></button>
+        <button class="box" aria-label="Box 5"></button>
+        <button class="box" aria-label="Box 6"></button>
+        <button class="box" aria-label="Box 7"></button>
+        <button class="box" aria-label="Box 8"></button>
+        <button class="box" aria-label="Box 9"></button>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="reset-btn">Reset Board</button>
+      <button id="reset-score-btn">Reset Score</button>
+    </div>
+  </main>
+  <script src="first.js"></script>
+</body>
+</html>
